@@ -1,4 +1,4 @@
 date=2026-11-30
-seq=440
-ts=1796009462
-scope=consumption
+seq=441
+ts=1796009463
+scope=rpm-curve
